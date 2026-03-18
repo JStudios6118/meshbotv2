@@ -1,0 +1,19 @@
+{
+  "name": "mesh-bot-v2",
+  "version": "1.0.0",
+  "description": "a javascript based bot for meshtastic",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JStudios6118/meshbotv2.git"
+  },
+  "author": "jstudios6118",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JStudios6118/meshbotv2/issues"
+  },
+  "homepage": "https://github.com/JStudios6118/meshbotv2#readme"
+}
